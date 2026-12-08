@@ -217,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2537-count-the-number-of-good-subarrays](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2540-minimum-common-value](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2540-minimum-common-value) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2706-buy-two-chocolates](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2706-buy-two-chocolates) |
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -600,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2706-buy-two-chocolates](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/2706-buy-two-chocolates) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/hemantkansal-web/Leetcode-Solutions/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
